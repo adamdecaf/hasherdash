@@ -2,11 +2,11 @@ module github.com/adamdecaf/hasherdash
 
 go 1.26.5
 
-require github.com/256foundation/asic-rs/go v0.8.10
+require github.com/256foundation/asic-rs/go v0.8.11
 
 require (
 	gopkg.in/yaml.v3 v3.0.1
-	modernc.org/sqlite v1.62.0
+	modernc.org/sqlite v1.63.0
 )
 
 require (
