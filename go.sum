@@ -1,5 +1,5 @@
-github.com/256foundation/asic-rs/go v0.8.11 h1:BZd14OPClVy9FdPRhxT4e2xgmxvvsH+4Fw27EkBX474=
-github.com/256foundation/asic-rs/go v0.8.11/go.mod h1:G+Nx9yZqojwZix8jAEzbmLNWxBC70+5QrMVowBggkvo=
+github.com/256foundation/asic-rs/go v0.9.0 h1:Kz19zDfWv9eR0oNBMi3xcZBG2+1PL0hEOtonP/X5FOI=
+github.com/256foundation/asic-rs/go v0.9.0/go.mod h1:G+Nx9yZqojwZix8jAEzbmLNWxBC70+5QrMVowBggkvo=
 github.com/dustin/go-humanize v1.1.0 h1:dbKTrvD0klcbBV/h4AWJdMuZogJACoMlvWIWZ5b2xWg=
 github.com/dustin/go-humanize v1.1.0/go.mod h1:hc1CvRkJMsgxqjmjMQF3QNRAZBwY8AXBAzKYoSX9sFI=
 github.com/google/pprof v0.0.0-20261016150608-1facf8f91b50 h1:PlNWJRxu5APSV0pWqfIsZ0qt9OOGHSWfZQ4zvx+WgWs=
